@@ -73,6 +73,9 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+**WORK IN PROGRESS**
+- (skvarel) Modified: Copyright year
+
 ### 0.5.1 (2026-11-08)
 - (skvarel) Added `meta.folder` typing and localized title for adapter/instance namespace.
 
@@ -101,7 +104,7 @@ If you like our work and would like to support us, we appreciate any donation.
 ## License
 MIT License
 
-Copyright (c) 2026 skvarel <skvarel@inventwo.com>
+Copyright (c) 2027 skvarel <skvarel@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
